@@ -1,0 +1,28 @@
+{
+  "name": "ralph-wiggum",
+  "version": "0.1.0",
+  "description": "Cross-agent Ralph Wiggum loop for iterative self-referential development with a completion promise and iteration cap.",
+  "author": {
+    "name": "Ananya Saxena",
+    "email": "ananyasaxena@users.noreply.github.com"
+  },
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "ralph-loop",
+      "path": "commands/ralph-loop.md",
+      "description": "Start an enforced Ralph loop in the current session"
+    },
+    {
+      "name": "cancel-ralph",
+      "path": "commands/cancel-ralph.md",
+      "description": "Cancel the active Ralph loop"
+    }
+  ],
+  "tags": [
+    "ralph",
+    "loop",
+    "development",
+    "automation"
+  ]
+}

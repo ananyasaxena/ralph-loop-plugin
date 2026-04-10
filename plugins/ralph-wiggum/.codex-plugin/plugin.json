@@ -1,0 +1,40 @@
+{
+  "name": "ralph-wiggum",
+  "version": "0.1.0",
+  "description": "Cross-agent Ralph Wiggum loop for iterative self-referential development with a completion promise and iteration cap.",
+  "author": {
+    "name": "Ananya Saxena",
+    "email": "ananyasaxena@users.noreply.github.com",
+    "url": "https://github.com/ananyasaxena/ralph-loop-plugin"
+  },
+  "homepage": "https://github.com/ananyasaxena/ralph-loop-plugin",
+  "repository": "https://github.com/ananyasaxena/ralph-loop-plugin",
+  "license": "MIT",
+  "keywords": [
+    "ralph",
+    "ralph-wiggum",
+    "loop",
+    "agentic-coding",
+    "automation"
+  ],
+  "skills": "./skills/",
+  "hooks": "./hooks.json",
+  "interface": {
+    "displayName": "Ralph Wiggum",
+    "shortDescription": "Run enforced Ralph loops for iterative agentic coding",
+    "longDescription": "Use Ralph Wiggum to keep an agent iterating on one prompt until it emits an exact completion promise or reaches a safety iteration cap. The plugin ships shared state, command, skill, and stop-hook conventions for Claude and Codex.",
+    "developerName": "Ananya Saxena",
+    "category": "Coding",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/ananyasaxena/ralph-loop-plugin",
+    "privacyPolicyURL": "https://github.com/ananyasaxena/ralph-loop-plugin",
+    "termsOfServiceURL": "https://github.com/ananyasaxena/ralph-loop-plugin",
+    "defaultPrompt": "Start a Ralph loop for this task with a completion promise and iteration cap",
+    "brandColor": "#F3C449",
+    "screenshots": []
+  }
+}

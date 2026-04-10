@@ -1,0 +1,26 @@
+{
+  "name": "ralph-loop-plugin",
+  "owner": {
+    "name": "Ananya Saxena",
+    "email": "ananyasaxena@users.noreply.github.com"
+  },
+  "metadata": {
+    "version": "0.1.0",
+    "description": "Cross-agent Ralph Wiggum loop plugin for Claude and Codex"
+  },
+  "plugins": [
+    {
+      "name": "ralph-wiggum",
+      "source": "./plugins/ralph-wiggum",
+      "description": "Run an enforced in-session Ralph loop with a completion promise and iteration cap",
+      "category": "development",
+      "tags": [
+        "ralph",
+        "loop",
+        "automation",
+        "iteration",
+        "agentic-coding"
+      ]
+    }
+  ]
+}
